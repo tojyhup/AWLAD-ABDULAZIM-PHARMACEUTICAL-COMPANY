@@ -1,0 +1,6 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://tojyhup.github.io/AWLAD-ABDULAZIM-PHARMACEUTICAL-COMPANY/sitemap.xml
+ 
